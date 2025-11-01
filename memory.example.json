@@ -1,0 +1,21 @@
+{
+  "memories": {
+    "nom": "André",
+    "projet": "Agent d'IA",
+    "langage": "Python",
+    "outil": "Ollama"
+  },
+  "conversation_history": [
+    {
+      "user": "Bonjour, je m'appelle André",
+      "agent": "Enchanté André ! Comment puis-je vous aider ?",
+      "timestamp": "2025-11-01 22:20:15"
+    },
+    {
+      "user": "Je développe un agent d'IA",
+      "agent": "C'est un projet passionnant ! Quel type d'agent développez-vous ?",
+      "timestamp": "2025-11-01 22:20:45"
+    }
+  ],
+  "last_saved": "2025-11-01 22:20:45"
+}

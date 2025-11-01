@@ -1,0 +1,12 @@
+# Dependencies for AI Agent Module 2
+
+# LangChain pour la gestion de l'historique
+langchain>=0.1.0
+langchain-community>=0.0.20
+
+# Support pour Ollama dans LangChain
+# Note: langchain-community inclut déjà le support Ollama
+
+# Vector Store (pour agent_vector_store.py)
+chromadb>=1.3.0
+sentence-transformers>=5.0.0
